@@ -1,14 +1,12 @@
 # Requirments 
-<a name = "struct">
 ## System Feature "Structure"
-</a>
 ### Description and Priority
 * Продукт должен состоять из одного модуля, занимать как можно меньше места на носителе. 
 ### Functional Requirments 
 * REQ-1: В задачи основного и единственного модуля программы будет входить работа самого приложения. 
 * REQ-2: Дополнительной задачей является сохранение статистики игрока. 
 * REQ-3: Сохранение статистики происходит в настраиваемый для каждого пользователя каталог. 
-## [[System Feature "GUI"|#gui)]]
+## System Feature "GUI"
 ### Description and Priority
 * Продукт должен иметь простой, понятный каждому интерфейс. 
 ### Functional Requirments
