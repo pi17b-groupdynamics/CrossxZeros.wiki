@@ -19,8 +19,8 @@ Will be create by <b>Vadim Peskov, Denis Druchevski, Vlad Fuhramann, Evgeniy Vol
 <b>Инсталляция</b><br/> 
 > процесс установки программного обеспечения на компьютер конечного пользователя. Выполняется особой программой (пакетным менеджером), присутствующей в операционной системе , или же входящим в состав самого программного обеспечения средством установки. 
 ## [Requirments](https://github.com/pi17b-groupdynamics/CrossxZeros/wiki/srs)
-* [System Feature "Structure"](https://github.com/pi17b-groupdynamics/CrossxZeros/wiki/srs/_edit#struct)
-* [System Feature "GUI"](https://github.com/pi17b-groupdynamics/CrossxZeros/wiki/srs/_edit#gui)
+* [System Feature "Structure"](https://github.com/pi17b-groupdynamics/CrossxZeros/wiki/srs#struct)
+* [System Feature "GUI"](https://github.com/pi17b-groupdynamics/CrossxZeros/wiki/srs/#gui)
 ### GUI-sketches
 #### Playing field
 ![](https://github.com/pi17b-groupdynamics/CrossxZeros/blob/bbfd41499066489c5068dab584dd868db6c8209a/game.jpg)
