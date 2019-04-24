@@ -18,19 +18,9 @@ Will be create by <b>Vadim Peskov, Denis Druchevski, Vlad Fuhramann, Evgeniy Vol
 
 <b>Инсталляция</b><br/> 
 > процесс установки программного обеспечения на компьютер конечного пользователя. Выполняется особой программой (пакетным менеджером), присутствующей в операционной системе , или же входящим в состав самого программного обеспечения средством установки. 
-## Requirments 
-### System Feature Structure 
-#### Description and Priority
-* Продукт должен состоять из одного модуля, занимать как можно меньше места на носителе. 
-#### Functional Requirments 
-* REQ-1: В задачи основного и единственного модуля программы будет входить работа самого приложения. 
-* REQ-2: Дополнительной задачей является сохранение статистики игрока. 
-* REQ-3: Сохранение статистики происходит в настраиваемый для каждого пользователя каталог. 
-### System Feature "GUI" 
-#### Description and Priority
-* Продукт должен иметь простой, понятный каждому интерфейс. 
-#### Functional Requirments
-* REQ-1: Интерфейс программы должен содержать лишь необходимые функции для управления функционалом программы. Данный подход, «ничего лишнего», обеспечит простое управление программой. Поддерживается два языка интерфейса(русский и английский).
+## [Requirments](https://github.com/pi17b-groupdynamics/CrossxZeros/wiki/srs)
+* [System Feature "Structure"](https://github.com/pi17b-groupdynamics/CrossxZeros/wiki/srs/_edit#struct)
+* [System Feature "GUI"](https://github.com/pi17b-groupdynamics/CrossxZeros/wiki/srs/_edit#gui)
 ### GUI-sketches
 #### Playing field
 ![](https://github.com/pi17b-groupdynamics/CrossxZeros/blob/bbfd41499066489c5068dab584dd868db6c8209a/game.jpg)
