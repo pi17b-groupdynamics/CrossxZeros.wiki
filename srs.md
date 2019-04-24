@@ -1,5 +1,7 @@
 # Requirments 
-## [[System Feature "Structure"|#struct]]
+<a name = "struct">
+## System Feature "Structure"
+</a>
 ### Description and Priority
 * Продукт должен состоять из одного модуля, занимать как можно меньше места на носителе. 
 ### Functional Requirments 
