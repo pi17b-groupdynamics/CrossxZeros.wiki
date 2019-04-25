@@ -1,4 +1,4 @@
-# [Vlad is love Fuhramann](https://github.com/ZetsubouBilly)
+# [Vlad is law Fuhramann](https://github.com/ZetsubouBilly)
 ## Roles and Goals
 Системный аналитик, тестировщик, разработчик программного обеспечения. Отвечает за реализацию звукового сопровождения в игре и поиск ошибок программы. Общается с клиентом и разрабатывает программную документацию.<br/>
 
