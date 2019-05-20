@@ -1,5 +1,5 @@
 # CrossesxZeros 
-Will be create by <b>[Vadim Peskov](peskov-vadim), [Denis Druchevsky](druchevsky-denis), [Vlad Fuhramann](fuhramann-vlad), [Evgeny Volotov](волотов-евгений)</b><br/> 
+Will be create by <b>[Vadim Peskov](peskov-vadim), [Denis Druchevsky](druchevsky-denis), [Vlad Fuhrmann](фурман-владислав), [Evgeny Volotov](волотов-евгений)</b><br/> 
 
 ## Task content 
 <b>Игра «Крестики-нолики».</b> 
